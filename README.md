@@ -1,6 +1,6 @@
 <div align="center">
 
-# 👋 Hey, I'm Ayush Dama
+# 👋 Hey, I'm Ayush
 
 ### Full-Stack Developer • Software Engineer • Problem Solver
 
